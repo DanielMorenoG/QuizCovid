@@ -1,0 +1,29 @@
+
+
+h1 {
+    text-align: center;
+    color: #222f3e;
+    margin-top: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.chart-section {
+    margin: 40px 0;
+}
+
+@media (max-width: 800px) {
+    .container {
+        padding: 10px;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+}
